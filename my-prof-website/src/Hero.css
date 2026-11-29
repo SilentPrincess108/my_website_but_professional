@@ -1,0 +1,36 @@
+.hero-section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: auto;
+    width: 70%;
+    gap: 2%;
+    overflow: hidden;
+}
+
+.pfp-container{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-section #pfp{
+    width: 300px;
+    border-radius: 100%;
+}
+
+.hero-content{
+    flex: 1;
+}
+
+.hero-content h1{
+    font-size: 40px;
+}
+
+.hero-content h2{
+    font-size: 30px;
+}
+
+.hero-content p{
+    font-size: 25px;
+}
